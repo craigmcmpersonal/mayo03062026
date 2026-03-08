@@ -1,0 +1,338 @@
+/* ============================================================
+   Original b2c-login.css (from Mayo Clinic B2C)
+   + Ionic overrides
+   ============================================================ */
+@media (prefers-color-scheme: dark) {
+    :root { background: white !important; color: #080808; }
+}
+/* ── Reset / base ── */
+body {
+    padding: 0;
+    margin: 0;
+    font-size: 16px;
+    line-height: 21px;
+    color: #080808;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-text-stroke: 0.45px rgba(0, 0, 0, 0.1);
+}
+h1 {
+    font-size: 24px;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 24px;
+    color: #080808;
+    line-height: 30px;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 12px;
+}
+/* ── Header ── */
+header {
+    position: relative;
+    padding-bottom: 18px;
+    max-width: 960px;
+    margin: 0 auto;
+}
+header .login-mayo-logo {
+    width: 50%;
+    margin: 2rem auto 0 auto;
+}
+header .login {
+    width: 66%;
+    margin: 0 auto;
+    float: none;
+    text-align: center;
+}
+header img {
+    margin-bottom: 16px;
+    height: 56px;
+    display: block;
+    margin-left: -60px;
+}
+header h1 {
+    font-size: 32px;
+    border: none;
+    margin-bottom: 16px;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: bold;
+}
+header p {
+    margin: 4px 0 0 0;
+    font-size: 20px;
+    line-height: 28px;
+}
+/* Red "Mayo Clinic Laboratories" subtitle */
+header p .mc-color-text-action-default {
+    color: inherit;
+}
+/* ── Content wrapper ── */
+.content {
+    max-width: 960px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+.body-containers {
+    width: 100%;
+    min-height: 300px;
+    margin: 0 auto;
+    display: flex;
+}
+.body-container-1 {
+    float: left;
+    flex: 1;
+    margin-bottom: 3rem;
+    min-height: 660px;
+}
+/* ── Login form card ── */
+.login-form {
+    margin: 0 auto;
+    float: none;
+    width: 55%;
+    border: 1px solid #d6d6d6;
+    padding: 50px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+/* ── Form labels ── */
+.form-label {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #080808;
+    transform: none !important;
+    --ion-transformed-text-size: 16px;
+}
+.label-sub {
+    color: inherit;
+}
+/* ── Ionic IonItem / IonInput reset ── */
+.input-item {
+    --padding-start: 0;
+    --inner-padding-end: 0;
+    --background: transparent;
+    --border-width: 0;
+    --highlight-height: 0;
+    --border-radius: 0;
+    --inner-border-width: 0;
+    width: 100%;
+    margin-top: 5px;
+    border-radius: 0;
+    overflow: visible;
+}
+input[type="password"]::-ms-reveal {
+    display: none;
+}
+.input-item ion-input {
+    --padding-start: 14px;
+    --padding-end: 30px;
+    --padding-top: 10px;
+    --padding-bottom: 10px;
+    border: 1px solid #080808;
+    border-radius: 4px;
+    --border-radius: 4px;
+    font-size: 16px;
+    color: #080808;
+    width: 100%;
+    box-sizing: border-box;
+    --background: #ffffff;
+    overflow: hidden;
+}
+.input-item ion-input:focus-within {
+    border-color: #0057b8;
+    box-shadow: 0 0 0 1px #0057b8;
+}
+/* ── Entry items (field rows) ── */
+.entry-item {
+    margin: 24px 0;
+}
+.entry-item:first-child {
+    margin-top: 0;
+}
+/* ── Password wrapper ── */
+.pwWrapper {
+    position: relative;
+}
+/* ── SHOW/HIDE password button ── */
+.btn-show-pw {
+    font-size: 12px;
+    font-weight: bold;
+    position: absolute;
+    right: 2px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    background-color: transparent !important;
+    color: #0057b8;
+    width: auto !important;
+    text-decoration: underline;
+    text-decoration-color: #0057b8;
+    border: none;
+    cursor: pointer;
+    padding: 8px 10px !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    font-family: inherit;
+    line-height: 1;
+}
+.btn-show-pw:hover {
+    color: #1371d5;
+    text-decoration-color: #1371d5;
+}
+/* ── Buttons (global pill style matching original) ── */
+button {
+    display: inline-block;
+    margin-top: 20px;
+    font: inherit;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 20px;
+    background-color: #0057b8;
+    border: 0 solid #0057b8;
+    border-radius: 999vw !important;
+    color: #ffffff;
+    line-height: 1.2em;
+    padding: 0.75rem 1.5rem !important;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+    box-sizing: border-box;
+}
+button:hover {
+    background-color: #1371d5;
+}
+/* ── Primary "Log in" button ── */
+.login-btn-primary,
+#next {
+    width: 100%;
+    margin: 0 !important;
+}
+/* ── "Buttons" row (flex for responsiveness) ── */
+.buttons {
+    display: flex;
+}
+/* ── Secondary links list ── */
+.secondary-actions-list {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+.secondary-actions-list li {
+    margin: 8px 0;
+    text-align: center;
+    font-size: 14px;
+}
+.secondary-actions-list li a,
+.secondary-actions-list li a:visited,
+.secondary-actions-list li span a {
+    font-size: 14px;
+    color: #0057b8;
+    text-decoration: underline;
+    text-decoration-color: #0057b8;
+}
+.secondary-actions-list li a:hover,
+.secondary-actions-list li span a:hover {
+    color: #1371d5;
+    text-decoration-color: #1371d5;
+}
+.icon-external-link {
+    color: #0057b8;
+    position: relative;
+    top: 3px;
+}
+/* ── "Mayo Clinic Employee Log in" (secondary/outline button) ── */
+.employee-btn {
+    background-color: transparent;
+    border: 2px solid #0057b8 !important;
+    color: #0057b8;
+    width: 100%;
+    margin-top: 16px;
+    border-radius: 999vw !important;
+    box-sizing: border-box;
+}
+.employee-btn:hover {
+    background-color: #ffffff;
+    border-color: #1371d5;
+    color: #1371d5;
+}
+/* ── Account help block ── */
+.account-help {
+    text-align: center;
+    margin-top: 16px;
+}
+.account-help p {
+    font-size: 14px;
+    line-height: 28px;
+}
+.account-help a {
+    color: #0057b8;
+    font-size: 14px;
+}
+/* ── Footer ── */
+footer > .row {
+    width: 100%;
+    border-top: 1px solid #e0e0e0;
+    padding: 24px;
+    text-align: center;
+    font-size: 13px;
+    box-sizing: border-box;
+}
+footer ul {
+    padding: 0;
+    list-style: none;
+}
+footer ul li {
+    margin: 0;
+    padding: 0;
+    color: #686868;
+    list-style: none;
+    margin-bottom: 6px;
+    font-size: 13px;
+}
+footer ul li a {
+    font-size: 16px;
+    color: #686868;
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+footer ul li a:visited {
+    color: #717268;
+}
+/* ── Ionic page/content reset ── */
+.login-ion-page {
+    --background: #ffffff;
+}
+.login-ion-content {
+    --background: #ffffff;
+    --color: #080808;
+}
+/* ── Responsive: tablet ── */
+@media only screen and (max-width: 768px) {
+    .login-form,
+    header .login {
+        width: auto;
+        margin: 0 3rem;
+        box-sizing: border-box;
+    }
+    header .login-mayo-logo {
+        width: 75%;
+    }
+}
+/* ── Responsive: mobile ── */
+@media only screen and (max-width: 431px) {
+    .login-form {
+        margin: 0 24px;
+        padding: 0;
+        border: none;
+        width: auto;
+    }
+    .account-help {
+        text-align: left;
+        margin: 0 1rem;
+    }
+    .buttons {
+        display: block;
+    }
+    header .login-mayo-logo {
+        width: 85%;
+    }
+}
